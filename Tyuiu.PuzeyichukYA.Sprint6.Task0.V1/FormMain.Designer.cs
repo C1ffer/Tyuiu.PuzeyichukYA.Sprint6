@@ -71,7 +71,7 @@
             Controls.Add(textBoxResult_PYA);
             Controls.Add(labelExspression_PYA);
             Name = "FormMain";
-            Text = "Form1";
+            Text = "Спринт #6 | Задание #0 | Вариант #1 | Выполнил: Пузейчук Я. А.";
             ResumeLayout(false);
             PerformLayout();
         }
