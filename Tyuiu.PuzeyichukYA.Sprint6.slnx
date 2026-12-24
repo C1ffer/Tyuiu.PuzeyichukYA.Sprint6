@@ -9,7 +9,11 @@
     <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Test/Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Test.csproj" Id="cbe7ecc6-03b3-451a-acd2-dbef71590a1a" />
     <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task1.V12/Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.csproj" Id="ea8f156c-16bc-4e13-bb0f-ad47fabbf0ff" />
   </Folder>
-  <Folder Name="/Task2/" />
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Lib.csproj" Id="b925c9a3-53b1-4718-8cc8-fdaca916916c" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Test/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Test.csproj" Id="96500927-f2fc-4476-b95e-7f3928c9fab1" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.csproj" Id="646a31e2-274d-4664-9ce0-ba5404216ca6" />
+  </Folder>
   <Folder Name="/Task3/" />
   <Folder Name="/Task4/" />
   <Folder Name="/Task5/" />

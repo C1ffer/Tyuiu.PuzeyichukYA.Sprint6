@@ -1,5 +1,4 @@
 using Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Lib;
-
 namespace Tyuiu.PuzeyichukYA.Sprint6.Task1.V12
 {
     public partial class FormMain : Form
