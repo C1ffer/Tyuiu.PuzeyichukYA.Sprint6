@@ -22,8 +22,8 @@ namespace Tyuiu.PuzeyichukYA.Sprint6.Task6.V21.Lib
 
             foreach (Match match in matches)
             {
-                if (match.Value.Contains(
-                    "g", StringComparison.OrdinalIgnoreCase))
+                // Ищем только строчную букву g
+                if (match.Value.Contains('g'))
                 {
                     result.Add(match.Value);
                 }
