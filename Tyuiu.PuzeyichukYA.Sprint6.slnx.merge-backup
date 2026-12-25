@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task0.V1.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task0.V1.Lib.csproj" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task0.V1.Test/Tyuiu.PuzeyichukYA.Sprint6.Task0.V1.Test.csproj" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task0.V1/Tyuiu.PuzeyichukYA.Sprint6.Task0.V1.csproj" Id="f10990a7-af75-48ac-b741-446ccd25a0b3" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Lib.csproj" Id="be7a727d-5434-49e5-8ec8-8359463d329a" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Test/Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.Test.csproj" Id="cbe7ecc6-03b3-451a-acd2-dbef71590a1a" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task1.V12/Tyuiu.PuzeyichukYA.Sprint6.Task1.V12.csproj" Id="ea8f156c-16bc-4e13-bb0f-ad47fabbf0ff" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Lib.csproj" Id="b925c9a3-53b1-4718-8cc8-fdaca916916c" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Test/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.Test.csproj" Id="96500927-f2fc-4476-b95e-7f3928c9fab1" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task2.V11/Tyuiu.PuzeyichukYA.Sprint6.Task2.V11.csproj" Id="646a31e2-274d-4664-9ce0-ba5404216ca6" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task3.V18.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task3.V18.Lib.csproj" Id="1f5da17c-5b3c-49f4-bcb5-ae39f6444604" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task3.V18.Test/Tyuiu.PuzeyichukYA.Sprint6.Task3.V18.Test.csproj" Id="a2ae0dfa-7091-4ee2-99c4-a6bd7566e239" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task3.V18/Tyuiu.PuzeyichukYA.Sprint6.Task3.V18.csproj" Id="157ad485-c821-4886-af04-0c0c9215127f" />
+<<<<<<< HEAD
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.Lib.csproj" Id="750a52d6-b5b2-4f3b-83c1-f0820b199f49" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.Test/Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.Test.csproj" Id="9456eb89-a076-49d9-aa2f-842bca88186f" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task4.V29/Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.csproj" Id="5c0787f2-7cf4-48ab-99ca-22142e3e5bbd" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Lib/Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Lib.csproj" Id="658b2f1c-8d24-4abd-ab01-6d4554cc385d" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Test/Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Test.csproj" Id="4a49387f-d13d-4e35-b1da-2fd8ecf76b7d" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint6.Task5.V20/Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.csproj" Id="6b7c029f-06c6-49f0-ae0a-3e123ffb9ddc" />
+  </Folder>
+=======
+  <Folder Name="/Task5/" />
+>>>>>>> origin/master
+  <Folder Name="/Task6/" />
+  <Folder Name="/Task7/" />
+</Solution>
