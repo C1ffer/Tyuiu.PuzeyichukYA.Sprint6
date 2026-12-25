@@ -5,26 +5,25 @@ namespace Tyuiu.PuzeyichukYA.Sprint6.Task4.V29.Lib
     {
         public double[] GetMassFunction(int startValue, int stopValue)
         {
-            int length = stopValue - startValue + 1;
-            double[] values = new double[length];
-
-            for (int i = 0; i < length; i++)
+            int len = stopValue - startValue + 1;
+            double[] valueArray = new double[len];
+            int count = 0;
+            for (int x = startValue; x <= stopValue; x++)
             {
-                double x = startValue + i;
-                double denominator = Math.Cos(x) - 2 * x;
-
-                if (Math.Abs(denominator) < 1e-10)
+                double y;
+                double denom = Math.Cos(x) - 2 * x;
+                if (denom == 0)
                 {
-                    values[i] = 0;
+                    y = 0;
                 }
                 else
                 {
-                    double result = (2 * x - 3) / denominator + 5 * x - 6;
-                    values[i] = Math.Round(result, 2);
+                    y = (2 * x - 3) / denom + 5 * x - 6;
                 }
+                valueArray[count] = Math.Round(y, 2);
+                count++;
             }
-
-            return values;
+            return valueArray;
         }
     }
 }
