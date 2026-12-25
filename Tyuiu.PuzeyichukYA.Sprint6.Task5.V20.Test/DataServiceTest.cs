@@ -1,6 +1,5 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Lib;
-using System;
 using System.IO;
 
 namespace Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Test
@@ -15,13 +14,16 @@ namespace Tyuiu.PuzeyichukYA.Sprint6.Task5.V20.Test
 
             try
             {
-                File.WriteAllText(path, "2 4.12345 -6.56789 7");
+                File.WriteAllText(
+                    path,
+                    "-17 0 12 -14,32 5 -7,84 35 0 -7"
+                );
 
                 DataService ds = new DataService();
 
                 double[] result = ds.LoadFromDataFile(path);
 
-                double[] expected = { 2, 4.123, -6.568, 7 };
+                double[] expected = { 0.0, 12.0, 0.0 };
 
                 CollectionAssert.AreEqual(expected, result);
             }
